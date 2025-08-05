@@ -1,0 +1,33 @@
+.welcome-section {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #f0f8ff, #e0f7fa);
+  border-radius: 12px;
+  margin: 40px auto;
+  max-width: 600px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.welcome-section h2 {
+  font-size: 2rem;
+  color: #004d40;
+}
+
+.welcome-section p {
+  font-size: 1.2rem;
+  margin: 20px 0;
+}
+
+.welcome-section button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #00796b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.welcome-section button:hover {
+  background-color: #004d40;
+}

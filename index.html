@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vôlei Estrela</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="splash-screen" class="splash-screen">
+    <div class="overlay"></div>
+    <div class="splash-content">
+      <h1>🏐 Vôlei Estrela</h1>
+      <button onclick="enterSite()">Entrar</button>
+    </div>
+  </div>
+
+  <header id="main-header" style="display:none;">
+    <h1>Vôlei Estrela </h1>
+    <nav>
+     
+      <a href="galeria.html">Galeria</a>
+      <a href="aluno.html">Área do Aluno</a>
+    </nav>
+  </header>
+
+  <footer id="main-footer" style="display:none;">
+    <p>© 2025 Vôlei Estrela</p>
+    <p></p>
+  </footer>
+
+  <script>
+    function enterSite() {
+      document.getElementById('splash-screen').style.display = 'none';
+      document.getElementById('main-header').style.display = 'block';
+      document.getElementById('main-footer').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
